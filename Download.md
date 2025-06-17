@@ -9,7 +9,6 @@ Find the latest workflows.
 Then download.
 ![image](https://github.com/user-attachments/assets/f7d78a41-f97b-41bd-96f5-ed02a0159e7a)
 On your server go to "Geyser-XXXX/extensions" and place it there.
-![image](https://github.com/user-attachments/assets/270f5d4a-8928-47e2-9000-c3e959ce21a3)
 
  
 
